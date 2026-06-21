@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# Build
+build/
+dist/
+.expo/
+
+# Environment variables
+.env
+.env.local
+.env.production
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+npm-debug.log*
+
+# Firebase (opcional - si prefieres usar variables de entorno)
+# src/services/firebaseConfig.js
